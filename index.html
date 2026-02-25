@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="project-name">KodNest Premium Build System</div>
+      <div class="progress-indicator" aria-label="Progress indicator">Step 1 / 4</div>
+      <div class="status-badge status-not-started" id="statusBadge">Not Started</div>
+    </header>
+
+    <section class="context-header">
+      <h1>Build with clarity, ship with proof.</h1>
+      <p>Use this workspace to execute one deliberate step at a time with consistent quality.</p>
+    </section>
+
+    <main class="workspace-layout">
+      <section class="primary-workspace" aria-label="Primary workspace">
+        <article class="card">
+          <h2>Primary Workspace</h2>
+          <p>
+            This area is intentionally reserved for the core interaction surface.
+            Keep layouts predictable, spacing disciplined, and communication explicit.
+          </p>
+          <div class="input-group">
+            <label for="workspaceNote">Execution Note</label>
+            <input id="workspaceNote" type="text" placeholder="Add a concise implementation note">
+          </div>
+          <div class="button-row">
+            <button class="btn btn-primary" type="button" id="startProgress">Mark In Progress</button>
+            <button class="btn btn-secondary" type="button" id="markShipped">Mark Shipped</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>System States</h2>
+          <p id="stateMessage">No work has started yet. Begin with a single concrete next step.</p>
+        </article>
+      </section>
+
+      <aside class="secondary-panel" aria-label="Secondary panel">
+        <article class="card">
+          <h2>Step Explanation</h2>
+          <p>Define one scoped objective, implement it cleanly, and attach proof before moving forward.</p>
+        </article>
+
+        <article class="card">
+          <h2>Copyable Prompt</h2>
+          <label for="promptBox">Prompt</label>
+          <textarea id="promptBox" rows="6">Implement this step with consistent spacing tokens, stable interaction patterns, and explicit completion proof.</textarea>
+          <div class="button-stack">
+            <button class="btn btn-secondary" type="button" id="copyPrompt">Copy</button>
+            <button class="btn btn-primary" type="button">Build in Lovable</button>
+            <button class="btn btn-secondary" type="button">It Worked</button>
+            <button class="btn btn-secondary" type="button">Error</button>
+            <button class="btn btn-secondary" type="button">Add Screenshot</button>
+          </div>
+          <p class="inline-feedback" id="copyFeedback" aria-live="polite"></p>
+        </article>
+      </aside>
+    </main>
+
+    <footer class="proof-footer">
+      <h2>Proof Checklist</h2>
+      <form id="proofForm" novalidate>
+        <div class="checklist-row">
+          <label class="check-item">
+            <input type="checkbox" id="uiBuiltCheck">
+            <span>UI Built</span>
+          </label>
+          <input type="text" id="uiBuiltProof" placeholder="Paste proof link or note">
+        </div>
+        <div class="checklist-row">
+          <label class="check-item">
+            <input type="checkbox" id="logicWorkingCheck">
+            <span>Logic Working</span>
+          </label>
+          <input type="text" id="logicWorkingProof" placeholder="Paste proof link or note">
+        </div>
+        <div class="checklist-row">
+          <label class="check-item">
+            <input type="checkbox" id="testPassedCheck">
+            <span>Test Passed</span>
+          </label>
+          <input type="text" id="testPassedProof" placeholder="Paste proof link or note">
+        </div>
+        <div class="checklist-row">
+          <label class="check-item">
+            <input type="checkbox" id="deployedCheck">
+            <span>Deployed</span>
+          </label>
+          <input type="text" id="deployedProof" placeholder="Paste proof link or note">
+        </div>
+      </form>
+      <p class="inline-feedback" id="proofFeedback" aria-live="polite"></p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
